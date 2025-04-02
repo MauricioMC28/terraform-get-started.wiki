@@ -1,5 +1,6 @@
 <p align='center'><img src='https://raw.githubusercontent.com/maycloud-mx/ilustraciones/0fab493b3286ec818ada37ebbed9165ccdbd169a/logotipos/terraform-logo.svg' height='50'></p>
 
+
 # ¿Qué es Infraestructura como Codigo con Terraform? 📄
 
 🔧 La herramienta Infraestructura como Codigo (IaC) permite administrar infraestructura por medio de archivos de configuración, en vez de una Interfaz gráfica.
